@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: fleetman-queue
+spec:
+  selector:
+    app: fleetman-queue
+  ports:
+  - name: web
+    port: 8161
+    targetPort: 8161
+  - name: tcp
+    port: 61616
+    targetPort: 61616
+  type: ClusterIP
