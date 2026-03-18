@@ -1,5 +1,11 @@
 # FleetmanK8s — Kubernetes Multi-Node Deployment
 
+[![Kubernetes](https://img.shields.io/badge/kubernetes-deployed-326CE5.svg)](https://kubernetes.io/)
+[![Docker](https://img.shields.io/badge/docker-ready-blue.svg)](https://www.docker.com/)
+[![kind](https://img.shields.io/badge/kind-cluster-orange.svg)](https://kind.sigs.k8s.io/)
+[![MongoDB](https://img.shields.io/badge/mongodb-persistent-47A248.svg)](https://www.mongodb.com/)
+[![Academic Project](https://img.shields.io/badge/academic-project-lightgrey.svg)](#)
+
 Deployment of a distributed microservices application (Fleetman) on a local multi-node Kubernetes cluster using kind.
 
 ## Architecture
